@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm person134
 
-<!--
-**person134/person134** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build whatever I feel like building and make sure they're cross-platform. I write CLI tools and desktop interfaces in Rust because I enjoy the process of developing them. 
 
-Here are some ideas to get you started:
+I keep everything open source because I'm all for an open source future. Most of my working tools are the result of stubbornness and pure luck.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Focus
+
+* Systems programming and hardware abstraction
+* Cross-platform architecture for CLI and GUI utilities
+* Writing lightweight code in Rust
+
+### Contact
+
+*You can't*
