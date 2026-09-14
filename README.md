@@ -1,4 +1,4 @@
-# Hello, I'm person134
+# Hello, I'm lnxperson
 
 I build whatever I feel like building and make sure they're cross-platform. I write CLI tools and desktop interfaces in Rust because I enjoy the process of developing them. 
 
